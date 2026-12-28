@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"3D open world multiplayer realistic driving game","main":"server.js","name":"realistic-driving-open-world-game","scripts":{"start":"node server.js"},"version":"1.0.0"}
